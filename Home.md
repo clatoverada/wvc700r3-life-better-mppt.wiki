@@ -8,6 +8,8 @@ Factory default pictures
 
 Remove L1 coil
 
+
+
 Remove Z3 relais
 
 Install additional OVP
