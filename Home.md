@@ -8,7 +8,7 @@ Factory default pictures
 
 Remove L1 coil
 
-
+![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-removed-L1-(1).png)
 
 Remove Z3 relais
 
