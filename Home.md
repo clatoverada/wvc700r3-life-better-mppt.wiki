@@ -4,16 +4,21 @@ This is the place for some illustrative photos to show the changes
 
 Factory default pictures
 
-**Remove and bridge L1 coil:**
+**STEP 1: Remove and bridge L1 coil:**
 
 ![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-removed-L1-(1).png)
 
-Remove Z3 relais
+**STEP 2: Remove Z3 relais:**
 
-Install additional OVP
+**STEP 3: Bridge Z3 Pins:**
 
-Move R42 (SMD 8,2k):
+**STEP 3: Install additional OVP:**
 
-Connect ATTINY85 to circuit board:
+**STEP 4: Move R42 (SMD 8,2k):**
+
+**STEP 5: Modify R20:**
+Solder a resistor with 39K in parallel to R20 to increase the clock frequency of the switching converter from 55 to 70kHz.
+
+**STEP 6: Connect ATTINY85 to circuit board:**
 
 ![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-wires-attiny85(1).png)
