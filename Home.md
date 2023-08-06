@@ -13,3 +13,6 @@ Factory default pictures
 Remove Z3 relais
 
 Install additional OVP
+
+Move R42 (SMD 8,2k):
+
