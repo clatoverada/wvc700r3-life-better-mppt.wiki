@@ -22,3 +22,6 @@ Solder a resistor with 39K in parallel to R20 to increase the clock frequency of
 **STEP 6: Connect ATTINY85 to circuit board:**
 
 ![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-wires-attiny85(1).png)
+
+4cm: black, orange
+6cm: green, blue, yellow, violet
