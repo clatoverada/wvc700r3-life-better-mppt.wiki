@@ -15,4 +15,5 @@ Install additional OVP
 Move R42 (SMD 8,2k):
 
 Connect ATTINY85 to circuit board:
+
 ![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-wires-attiny85(1).png)
