@@ -1,4 +1,4 @@
-There are various reports of some devices displaying incorrect voltages in the mobile app. Usually the voltage is about 20 volts too high.
+There are various reports of some devices displaying incorrect and wrong voltages in the mobile app. Usually the voltage is about 20 volts too high.
 
 The calibration described here is optional and not necessary for the advanced control. 
 
@@ -14,5 +14,7 @@ Step 3:
 Now set the power to 1% and then carry out the zero setting at the bottom. 
 
 The inverter then scales the current AC and DC voltages to 43V and 230V and the current to 0A. Therefore, the actual voltages should correspond to these two values and the inverter should not draw any current other than stand-by.
+
+Hopefully your WVC-600 / WVC-700R3-Life inverter is now displaying the correct voltages and currents again.
 
 Nevertheless, don't expect too much from the measurements, they remain somewhat inaccurate :-)
