@@ -17,7 +17,7 @@ Factory default pictures
 **STEP 4: Move R42 (SMD 8,2k):**
 
 **STEP 5: Modify R20:**
-Solder a resistor with 39K in parallel to R20 to increase the clock frequency of the switching converter from 55 to 70kHz.
+Solder a resistor with 39K (SMD 0805) in parallel to R20 to increase the clock frequency of the switching converter from 55 to 70kHz.
 
 **STEP 6: Connect ATTINY85 to circuit board:**
 
