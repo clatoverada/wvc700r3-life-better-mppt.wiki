@@ -23,6 +23,3 @@ Solder a resistor with 39K (SMD 0805) in parallel to R20 to increase the clock f
 
 ![](https://github.com/clatoverada/wvc700r3-live-better-mppt/blob/main/wiki/wvc700-wires-attiny85(1).png)
 
-4cm: black, orange, red, yellow
-
-6cm: green, blue, violet
