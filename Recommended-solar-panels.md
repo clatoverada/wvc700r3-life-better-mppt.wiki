@@ -1,0 +1,1 @@
+The inverter data sheet specifies a voltage range of 22-60 volts. However, the input stage only has capacitors with 50V.
