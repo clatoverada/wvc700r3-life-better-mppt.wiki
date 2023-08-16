@@ -16,6 +16,8 @@ Factory default pictures
 
 **STEP 4: Move R42 (SMD 8,2k):**
 
+[wvc700-move-r42.png](https://github.com/clatoverada/wvc700r3-life-better-mppt/blob/main/wiki/wvc700-move-r42.png)
+
 **STEP 5: Modify R20:**
 Solder a resistor with 39K (SMD 0805) in parallel to R20 to increase the clock frequency of the switching converter from 55 to 70kHz.
 
