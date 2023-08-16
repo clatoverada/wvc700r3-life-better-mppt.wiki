@@ -14,7 +14,7 @@ Factory default pictures
 
 **STEP 3: Install additional OVP:**
 
-**STEP 4: Move R42 (SMD 8,2k):**
+**STEP 4: Move R42 (SMD 0603 8,2k):**
 
 ![](https://github.com/clatoverada/wvc700r3-life-better-mppt/blob/main/wiki/wvc700-move-r42.png)
 
