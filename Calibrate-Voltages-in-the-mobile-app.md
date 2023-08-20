@@ -7,7 +7,9 @@ The calibration described here is optional and not necessary for the advanced co
 The calibration is only for the measurements and power calculations that the main processor makes. The data in the app will then be distorted. 
 
 Step 1:
-However, the problem can be remedied via the calibration function in the secret menu in the mobile app. To do this, the inverter must be supplied with exactly 43V on the "DC" side and 230V on the "AC" side. Check, that you have current limiting correctly set if you are on regulated labor supply.
+However, the problem can be remedied via the calibration function in the secret menu in the mobile app. To do this, the inverter must be supplied with exactly 43V on the "DC" side and 230V on the "AC" side.
+
+**Make absolutely sure that you have the currents under control. For example, with a current limiter on a laboratory power supply.**
 
 Step 2:
 Then tap in the app on the installation page above the free area between the two buttons, to access the hidden functions.
