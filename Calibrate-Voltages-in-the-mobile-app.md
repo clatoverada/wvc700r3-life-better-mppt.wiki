@@ -1,5 +1,7 @@
 There are various reports of some devices displaying incorrect and wrong voltages in the mobile app. Usually the voltage is about 20 volts too high.
 
+**Please follow the instructions only if you know what you are doing. If there are any uncertainties, please ask someone with knowledge first.**
+
 The calibration described here is optional and not necessary for the advanced control. 
 
 The calibration is only for the measurements and power calculations that the main processor makes. The data in the app will then be distorted. 
