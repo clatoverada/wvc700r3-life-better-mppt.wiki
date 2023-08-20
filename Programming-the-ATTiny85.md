@@ -1,6 +1,12 @@
 Programming the ATTiny85
 
+Install Arduino IDE:
 
+(todo)
+
+Write script to ATTiny85:
+
+(todo)
 
 Write Fuses:
 
